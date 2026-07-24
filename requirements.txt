@@ -1,0 +1,10 @@
+torch>=1.12
+torchvision>=0.13
+numpy>=1.21
+scipy>=1.7
+Pillow>=9.0
+tqdm>=4.64
+scikit-learn>=1.0
+ftfy>=6.1
+regex>=2022.1.18
+tensorboard>=2.10

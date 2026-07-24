@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# External datasets, prompt caches, and checkpoints
+dataset/
+pseudo_label/
+data/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+
+# Experiment outputs
+result/
+results/
+runs/
+*.mat
+*.npy
+events.out.tfevents.*
